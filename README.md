@@ -98,7 +98,6 @@ It uses an SQLite database to store account details, employee information, and t
 ### 👨‍💼 Employee Management
 ![Employee Management](screenshots/emp_management.png)
 
-> Add your actual project screenshots to the `screenshots` folder and use the matching filenames above.
 
 ---
 
