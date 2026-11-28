@@ -1,0 +1,21 @@
+
+# SQLite database and temporary files
+*.db
+*.db-shm
+*.db-wal
+
+# Old JSON data and backups
+bank_data.json
+employee_data.json
+*.bak
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE files
+.vscode/
