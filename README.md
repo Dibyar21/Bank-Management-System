@@ -108,19 +108,19 @@ It uses an SQLite database to store account details, employee information, and t
 Bank-Management-System/
 │
 ├── bank_management_system.py
-│
-├── bank_management.db
-│
+├── assets/
+│   └── .gitignore
+├── README.md
 ├── screenshots/
 │   ├── login.png
 │   ├── dashboard.png
-│   ├── account-management.png
-│   ├── transactions.png
-│   └── employee-management.png
+│   ├── acc_management.png
+│   ├── emp_management.png
+│   └── transactions.png
 │
-├── .gitignore
-│
-└── README.md
+└── .github/
+    └── workflows/
+        └── release.yml
 ```
 
 > The database file may be generated automatically when the application runs. Avoid committing a database containing real customer information.
