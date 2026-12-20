@@ -213,7 +213,7 @@ Contributions, suggestions, and improvements are welcome!
 
 **Dibyaranjan Jena**
 
-GitHub: [Your GitHub Profile](https://github.com/Dibyar21)
+GitHub: [My GitHub Profile](https://github.com/Dibyar21)
 ---
 
 <div align="center">
